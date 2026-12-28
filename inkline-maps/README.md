@@ -98,10 +98,6 @@ The snapshot test compares rendered pixels with a committed PNG golden file.
 
 The multipolygon tests check reversed way direction, inner rings, relation labels, and SVG fill rules.
 
-## Continuous integration
-
-GitHub Actions runs tests and the Gradle build on pushes to main and pull requests.
-
 ## Limitations
 
 The parser supports nodes, ways, relations, and tags.

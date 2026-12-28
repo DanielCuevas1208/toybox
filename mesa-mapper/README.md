@@ -1,6 +1,5 @@
 # Mesa Mapper
 
-[![CI](https://github.com/DanielCuevas1208/mesa-mapper/actions/workflows/ci.yml/badge.svg)](https://github.com/DanielCuevas1208/mesa-mapper/actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Language: D](https://img.shields.io/badge/language-D-blue.svg)](https://dlang.org)
 
@@ -166,7 +165,7 @@ triangulation, the Voronoi diagram, polygon queries, the spatial index, cell
 areas, nearest-cell search, and the SVG output. A tiling test samples the
 plane. It verifies that each sample lies in exactly one Voronoi cell.
 
-The CI workflow builds and tests the project on DMD and LDC.
+Run the tests with DMD or LDC.
 
 ## Roadmap
 

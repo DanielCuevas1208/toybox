@@ -5,7 +5,7 @@ Open `greenwich-2025-06-01.svg` in a browser.
 The sample uses 2025-06-01 00:00 UTC.
 It uses latitude 51.4769 degrees and east longitude 0 degrees.
 
-Generate the sample with this command from the repository root.
+Generate the sample with this command from the project folder.
 
 ```bash
 dotnet run --project src/PaperOrrery.Cli -- chart --date 2025-06-01T00:00:00 --lat 51.4769 --lon 0 --out samples/greenwich-2025-06-01.svg

@@ -1,8 +1,8 @@
 {
     "name": "mesa-mapper",
     "description": "Build convex hulls, Delaunay triangulations, and Voronoi diagrams from 2D point sets. Write the result as a scalable SVG image.",
-    "homepage": "https://github.com/DanielCuevas1208/mesa-mapper",
-    "repository": "https://github.com/DanielCuevas1208/mesa-mapper.git",
+    "homepage": "https://github.com/DanielCuevas1208/toybox/tree/main/mesa-mapper",
+    "repository": "https://github.com/DanielCuevas1208/toybox.git",
     "authors": ["Mesa Mapper contributors"],
     "copyright": "Copyright (c) 2026 Mesa Mapper contributors",
     "license": "MIT",

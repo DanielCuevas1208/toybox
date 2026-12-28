@@ -2,15 +2,25 @@
 
 Small projects I made because I was bored, curious, or trying something out. Some of them might get another weekend. Some of them might never get another update.
 
-Pick something that looks fun. Each folder has its own setup instructions and license. There’s no shared build or release schedule.
+Pick something that looks fun. Start in the folder you pick. Each has its own setup instructions and license. There’s no shared build or release schedule.
 
-| Project | What to try | Original snapshot |
+| Project | Language | What to try |
 | --- | --- | --- |
-| [Paper Orrery](./paper-orrery/) | Pick an observing site and draw the sky in SVG. | [Source](https://github.com/DanielCuevas1208/paper-orrery/tree/87659470c977d6c0eea7baa70fdfc5942bbe17f6) |
-| [Mesa Mapper](./mesa-mapper/) | Compare a Voronoi diagram with its Delaunay triangulation. | [Source](https://github.com/DanielCuevas1208/mesa-mapper/tree/50cdadc83a728feee50ec4b3aa3670c08d1a4d75) |
-| [Automata Lens](./automata-lens/) | Watch a regex turn into a state machine and step through a match. | [Source](https://github.com/DanielCuevas1208/automata-lens/tree/b0b949b0a45fee288588a6064ee82f79943a7748) |
-| [HM Lens](./hm-lens/) | Follow the type inference trace for a tiny expression. | [Source](https://github.com/DanielCuevas1208/hm-lens/tree/2b9863ba1d5f18bb56264d6e0d053b5477f9a1b8) |
-| [Stonehue](./stonehue/) | Play a small game of Go against a Common Lisp engine. | [Source](https://github.com/DanielCuevas1208/stonehue/tree/3c1f1f5d281d9c0dda862b96f9404210ab4d5935) |
-| [Inkline Maps](./inkline-maps/) | Style an offline map and render it as PNG or SVG. | [Source](https://github.com/DanielCuevas1208/inkline-maps/tree/6ae7de62e4675a675301ebc44a17d46ba256a8a7) |
+| [Paper Orrery](./paper-orrery/) | F# | Plot the night sky for an observing site. |
+| [Mesa Mapper](./mesa-mapper/) | D | Turn one point set into three geometric diagrams. |
+| [Automata Lens](./automata-lens/) | Racket | Step through a regular expression as a state machine. |
+| [HM Lens](./hm-lens/) | Standard ML | Follow the type inference trace for a tiny expression. |
+| [Stonehue](./stonehue/) | Common Lisp | Play Go against a Common Lisp engine. |
+| [Inkline Maps](./inkline-maps/) | Kotlin | Render a local OpenStreetMap extract with your own styles. |
+| [Dungeonwright](./dungeonwright/) | GDScript | Explore a seeded dungeon and share the challenge code. |
+| [Patchbay Synth](./patchbay-synth/) | Julia | Wire up a synth patch and render it offline. |
+| [Tonewright](./tonewright/) | Ruby | Identify a chord or inspect a progression. |
+| [Harmonic Tide](./harmonic-tide/) | Fortran | Build a tide table from harmonic constituents. |
+| [Clausecraft](./clausecraft/) | OCaml | Turn a Sudoku puzzle into a SAT problem. |
+| [Leaflitter](./leaflitter/) | C | Compress a file and follow the bits back to the original. |
 
-The original repositories keep the full history. These snapshots omit repository automation. Each project retains its own license and attribution.
+## Running a project
+
+Clone [Toybox](https://github.com/DanielCuevas1208/toybox), then change into the project folder before running its commands. For example, use `cd toybox/dungeonwright` for the Godot game.
+
+These are snapshots. Each folder keeps its own license and attribution. The original build workflows are omitted.

@@ -1,6 +1,5 @@
 # Stonehue
 
-[![CI](https://github.com/DanielCuevas1208/stonehue/actions/workflows/ci.yml/badge.svg)](https://github.com/DanielCuevas1208/stonehue/actions/workflows/ci.yml)
 
 Play Go through the Go Text Protocol and inspect how Monte Carlo tree search chooses a move. Stonehue is a Common Lisp engine for boards from 3×3 through 19×19.
 
@@ -8,7 +7,7 @@ Play Go through the Go Text Protocol and inspect how Monte Carlo tree search cho
 
 Install SBCL.
 Install FiveAM through Quicklisp or the operating system package.
-Run commands from the repository root.
+Run commands from the project folder.
 
 Start a GTP session:
 
@@ -211,7 +210,7 @@ loadsgf game.sgf 24
 
 See [examples/sample-sgf-session.txt](examples/sample-sgf-session.txt).
 
-## Tests and CI
+## Tests
 
 The FiveAM suite covers these areas:
 
@@ -223,11 +222,6 @@ The FiveAM suite covers these areas:
 - transposition table state sharing;
 - GTP replies and fixtures;
 - SGF parsing, writing, and replay.
-
-The CI workflow runs clean compilation.
-It runs the FiveAM suite.
-It builds the standalone engine.
-It runs GTP and SGF smoke sessions.
 
 Run the full local checks:
 
@@ -265,11 +259,6 @@ The 0.3.0 slice now includes state-safe transposition statistics.
 The remaining work includes tree reuse, pondering, and `gogui-interrupt`.
 
 See [ROADMAP.md](ROADMAP.md) for release details.
-
-## Test status
-
-CI checks are defined in `.github/workflows/ci.yml`.
-Run the local commands above before proposing another release.
 
 ## License
 

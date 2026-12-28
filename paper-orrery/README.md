@@ -5,7 +5,7 @@ Draw a sky chart for an observing site and time using bundled astronomy data. Pa
 ## Setup
 
 Install the .NET 8 SDK.
-Run these commands from the repository root.
+Run these commands from the project folder.
 
 ```bash
 dotnet restore PaperOrrery.sln --locked-mode
@@ -134,7 +134,7 @@ See [ROADMAP.md](ROADMAP.md) for possible future work and explicit boundaries.
 
 ## Test status
 
-Run `dotnet test PaperOrrery.sln -c Release` after [setup](#setup). See the [CI workflow](.github/workflows/ci.yml) for the build and test environment.
+Run `dotnet test PaperOrrery.sln -c Release` after [setup](#setup).
 
 ## License
 
