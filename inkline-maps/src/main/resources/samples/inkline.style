@@ -1,0 +1,21 @@
+# Inkline Maps sample style
+canvas.width=1200
+canvas.height=800
+canvas.background=#f6f0e4
+water.fill=#b9dfe7
+water.stroke=#78aeb8
+building.fill=#e6d6c1
+building.stroke=#b89673
+road.primary.stroke=#c56c55
+road.primary.width=8
+road.secondary.stroke=#d18a60
+road.secondary.width=6
+road.tertiary.stroke=#e4b06e
+road.tertiary.width=4
+road.residential.stroke=#fffaf0
+road.residential.width=3
+road.service.stroke=#fffaf0
+road.service.width=2
+label.fill=#403831
+label.font=SansSerif
+label.size=18

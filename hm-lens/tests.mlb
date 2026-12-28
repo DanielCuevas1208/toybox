@@ -1,0 +1,9 @@
+$(SML_LIB)/basis/basis.mlb
+src/Span.sml
+src/Token.sml
+src/Ast.sml
+src/Lexer.sml
+src/Parser.sml
+src/Type.sml
+src/Infer.sml
+tests/Test.sml

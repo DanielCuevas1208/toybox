@@ -1,0 +1,3 @@
+let val first = fn r => #x r
+in {a = first {x = 1, y = true}, b = first {x = "s"}}
+end

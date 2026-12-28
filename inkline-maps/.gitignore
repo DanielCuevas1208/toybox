@@ -1,0 +1,13 @@
+.gradle/
+.kotlin/
+build/
+out/
+.idea/
+*.iml
+*.class
+*.log
+
+# Local editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+# Dub build artifacts
+.dub/
+bin/
+
+# Generated SVG output
+*.svg
+
+# Compiler and linker outputs
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.pdb
+*.exp
+*.ilk
+*.map
+
+# Editor and OS noise
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

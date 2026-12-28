@@ -1,0 +1,3 @@
+let val describe = fn x => show x
+in {a = describe 1, b = describe true}
+end

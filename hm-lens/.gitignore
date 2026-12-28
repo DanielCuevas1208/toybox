@@ -1,0 +1,20 @@
+# Build products from MLton
+hm-lens
+hm-lens.exe
+hm-lens-test
+hm-lens-test.exe
+
+# Build products from MLKit
+hm-lens-mlkit
+hm-lens-test-mlkit
+hm-lens-mlton
+hm-lens-test-mlton
+
+# MLKit intermediate compilation output
+MLB/
+src/MLB/
+tests/MLB/
+
+# Compiled objects
+*.o
+*.s

@@ -1,0 +1,3 @@
+case SOME 1 of
+  SOME x => x
+| NONE => 0

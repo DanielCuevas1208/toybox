@@ -1,0 +1,6 @@
+let val first = fn l =>
+  case l of
+    Cons x xs => x
+  | Nil => 0
+in {a = first (Cons 1 (Cons 2 Nil)), b = first Nil}
+end
